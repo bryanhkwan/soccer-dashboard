@@ -1,11 +1,36 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-11-28T06:47:09.129Z",
+  "generatedAt": "2026-11-29T06:47:44.381Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 207,
+  "totalCount": 208,
   "players": [
+    {
+      "id": 4031,
+      "announcementDateUtc": "2026-11-28T18:00:14.76",
+      "announcementText": "I’m thankful for everything I’ve learned, the opportunities I’ve had, and the people who have supported me throughout my journey. I’m excited to begin a new chapter and find a place where I can continue to grow both on and off the field.\n\nPosition: CDM/CM\nClass: Sophomore\nEligibility: 2 years remaining\nNationality: Sweden 🇸🇪\nGPA: 3.9\n\nLooking forward to what the future holds!",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Alice Hanski",
+        "firstName": "Alice",
+        "lastName": "Hanski",
+        "username": "alice.hanski",
+        "city": "Täby",
+        "state": "Stockholm County",
+        "positions": "M",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "",
+        "profileId": 2772935
+      },
+      "priorSchool": {
+        "displayName": "Middle Georgia State University Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Macon",
+        "state": "GA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/alice.hanski/soccerwomen/4031"
+    },
     {
       "id": 4027,
       "announcementDateUtc": "2026-11-27T16:52:19.017",
