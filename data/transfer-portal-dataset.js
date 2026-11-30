@@ -1,11 +1,36 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-11-29T06:47:44.381Z",
+  "generatedAt": "2026-11-30T07:00:28.224Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 208,
+  "totalCount": 209,
   "players": [
+    {
+      "id": 4035,
+      "announcementDateUtc": "2026-11-29T18:20:05.813",
+      "announcementText": "After two season with Brescia University's women's soccer program, I have decided to enter the transfer portal and pursue a new challenge in my collegiate career. \nI am looking to find a home where I am able to take my academic career to the next level, challenge myself as an athlete, and become apart of a family-oriented team. With two season of NAIA experience, I would take any opportunity to continue at the NAIA level or advance to NCAA division two. My academic goals are to get my Bachelor's in English, and further my education to complete a Master's in Business Administration. \nI am beyond excited to see where this next chapter takes me and I look forward to connecting with coaches and programs! Please feel free to reach out at any time for any questions!\nThank you all,\nLillian. ",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Lillian Garcia",
+        "firstName": "Lillian",
+        "lastName": "Garcia",
+        "username": "lillian.garcia",
+        "city": "Eaton",
+        "state": "OH",
+        "positions": "F, M, D",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "",
+        "profileId": 1875823
+      },
+      "priorSchool": {
+        "displayName": "Brescia University Women's Soccer",
+        "division": "NAIA",
+        "city": "Owensboro",
+        "state": "KY"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/lillian.garcia/soccerwomen/4035"
+    },
     {
       "id": 4031,
       "announcementDateUtc": "2026-11-28T18:00:14.76",
