@@ -1,11 +1,36 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-11-30T07:00:28.224Z",
+  "generatedAt": "2026-12-01T07:03:39.433Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 209,
+  "totalCount": 210,
   "players": [
+    {
+      "id": 4064,
+      "announcementDateUtc": "2026-12-01T05:14:46.913",
+      "announcementText": "My idea transfer opportunity would be to attend a four-year college or university where I can complete my bachelors degree and counseling in psychology. I would prefer a school located in North Carolina or a surrounding state that offers strong, academic programs, affordable tuition, financial aid and scholarship opportunities. I am also interested in a university that provides opportunity to continue playing soccer, gaining hands on experience in my field and grow academically personally and professionally. Ideally, I would like a supportive campus environment that accepts most of my previous college credits and helps me stay on track towards graduation.",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Shania Jones",
+        "firstName": "Shania",
+        "lastName": "Jones",
+        "username": "shania.moniquejones",
+        "city": "Warsaw",
+        "state": "NC",
+        "positions": "M, D",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "",
+        "profileId": 1659175
+      },
+      "priorSchool": {
+        "displayName": "Mid-Atlantic Christian University Women's Soccer",
+        "division": "USCAA",
+        "city": "Elizabeth City",
+        "state": "NC"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/shania.moniquejones/soccerwomen/4064"
+    },
     {
       "id": 4035,
       "announcementDateUtc": "2026-11-29T18:20:05.813",
