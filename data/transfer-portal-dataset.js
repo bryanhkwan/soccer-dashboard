@@ -1,11 +1,161 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-01T07:03:39.433Z",
+  "generatedAt": "2026-12-03T08:13:34.437Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 210,
+  "totalCount": 216,
   "players": [
+    {
+      "id": 4094,
+      "announcementDateUtc": "2026-12-02T20:38:15.467",
+      "announcementText": "After deciding where I wanted to play soccer, I thought my current college would be a great fit. That was until I was informed it would be shutting down in 2028. I am now searching for a new college to call home. I play at forward, midfield, and sometimes outside back. I’ve always been extremely passionate about the sport of soccer. Athletically, I would describe myself as being fast, having a great amount of endurance, focused, and driven. I also pride myself on being very coachable. I’m looking for a competitive level of play as I currently come from a division ll team. At the moment, I am undecided in my major. Ultimately, I would love to transfer for the spring semester.",
+      "yearsOfEligibility": 4,
+      "athlete": {
+        "displayName": "Addison Emenheiser",
+        "firstName": "Addison",
+        "lastName": "Emenheiser",
+        "username": "addison.emenheiser",
+        "city": "York",
+        "state": "PA",
+        "positions": "F, M",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 2426553
+      },
+      "priorSchool": {
+        "displayName": "Mansfield University Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Mansfield",
+        "state": "PA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/addison.emenheiser/soccerwomen/4094"
+    },
+    {
+      "id": 4093,
+      "announcementDateUtc": "2026-12-02T20:32:22.997",
+      "announcementText": "I am a forward and midfielder transferring from Mission University (NAIA) with 3 years of eligibility remaining. During my 2026 freshman season, I started 13 matches, logged 1,164 minutes, and led my team in scoring with 4 goals and a 69.6% shots-on-goal rate.\nI am looking for a competitive program at the NCAA D1, D2, D3, or top-tier NAIA level—ideally closer to home in Arkansas, Missouri, or the surrounding region, though I am open to the right fit anywhere. My goal is to join a high-level environment that prioritizes player development and will help prepare me to compete at the professional level.\nAcademically, I am pursuing a degree in Exercise Science. My highlight film and full game footage are available on my profile—please feel free to reach out!",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Myla Skenderović",
+        "firstName": "Myla",
+        "lastName": "Skenderović",
+        "username": "myla.skenderovic",
+        "city": "Beebe",
+        "state": "AR",
+        "positions": "F, M",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 2506639
+      },
+      "priorSchool": {
+        "displayName": "Mission University Women's Soccer",
+        "division": "NAIA",
+        "city": "Springfield",
+        "state": "MO"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/myla.skenderovic/soccerwomen/4093"
+    },
+    {
+      "id": 4088,
+      "announcementDateUtc": "2026-12-02T16:59:20.163",
+      "announcementText": "After 2 years at Benedictine University and another previous 2 at a Juco, I’ve decided to enter the transfer portal to look at new opportunities. I am a versatile midfielder who can both attack and defend and I can play with both my left and right. I am looking for a new challenge and hoping to get a masters degree in Business too. ",
+      "yearsOfEligibility": 1,
+      "athlete": {
+        "displayName": "Michaela Dennehy",
+        "firstName": "Michaela",
+        "lastName": "Dennehy",
+        "username": "michaela.dennehy",
+        "city": "Mesa",
+        "state": "AZ",
+        "positions": "M, D",
+        "highSchoolGraduationYear": 2022,
+        "plannedMajor": "",
+        "profileId": 1765584
+      },
+      "priorSchool": {
+        "displayName": "Benedictine University Mesa Women's Soccer",
+        "division": "NAIA",
+        "city": "Mesa",
+        "state": "AZ"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/michaela.dennehy/soccerwomen/4088"
+    },
+    {
+      "id": 4080,
+      "announcementDateUtc": "2026-12-02T00:56:50.507",
+      "announcementText": "I appreciate everything this experience has taught me, all the opportunities I’ve been given, and everyone who has been there to support me. I’m ready for a new challenge and excited to see what the next chapter brings, both in soccer and beyond.\n\nPosition: D\nClass: Freshman\nEligibility: 3 years\nNationality: Sweden 🇸🇪",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Ida Lindgren",
+        "firstName": "Ida",
+        "lastName": "Lindgren",
+        "username": "ida.lindgren",
+        "city": "Stockholm",
+        "state": "Stockholm County",
+        "positions": "D",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 2776509
+      },
+      "priorSchool": {
+        "displayName": "Middle Georgia State University Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Macon",
+        "state": "GA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/ida.lindgren/soccerwomen/4080"
+    },
+    {
+      "id": 4079,
+      "announcementDateUtc": "2026-12-02T00:50:11.917",
+      "announcementText": "I am a Swedish international student-athlete looking to transfer for Fall 2027 after completing my freshman year at Middle Georgia State University. My preferred positions are winger and forward, but I also have experience playing as a fullback.\n\nI am looking for a competitive NCAA or NAIA program where I can make an impact, continue developing as a player, and be part of a positive, ambitious, and supportive team environment.\n\nAcademically, I am looking to pursue a degree in Computer Science, preferably with opportunities to specialize in Artificial Intelligence. I am open to different locations across the United States and am interested in both athletic and academic scholarship opportunities.",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Claudia Halvarsson",
+        "firstName": "Claudia",
+        "lastName": "Halvarsson",
+        "username": "claudia.halvarsson",
+        "city": "Löddeköpinge",
+        "state": "Skåne län",
+        "positions": "F, D",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 2776504
+      },
+      "priorSchool": {
+        "displayName": "Middle Georgia State University Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Macon",
+        "state": "GA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/claudia.halvarsson/soccerwomen/4079"
+    },
+    {
+      "id": 4070,
+      "announcementDateUtc": "2026-12-01T17:15:46.57",
+      "announcementText": "\nAlthough my season at USFCA didn’t go as planned, I continued to demonstrate my competitiveness, work ethic, and consistency. I am searching for a school where I can feel valued, make an impact, and be able to call it home for the next few years. Previously at GWU I had 600+ minutes as an outside and center back.",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Cara Davidson",
+        "firstName": "Cara",
+        "lastName": "Davidson",
+        "username": "cara.davidson",
+        "city": "Peoria",
+        "state": "AZ",
+        "positions": "D",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "",
+        "profileId": 1750007
+      },
+      "priorSchool": {
+        "displayName": "University of San Francisco Women's Soccer",
+        "division": "NCAA D1",
+        "city": "SF",
+        "state": "CA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/cara.davidson/soccerwomen/4070"
+    },
     {
       "id": 4064,
       "announcementDateUtc": "2026-12-01T05:14:46.913",
