@@ -1,11 +1,36 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-03T08:13:34.437Z",
+  "generatedAt": "2026-12-04T15:21:23.369Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 216,
+  "totalCount": 217,
   "players": [
+    {
+      "id": 4109,
+      "announcementDateUtc": "2026-12-03T16:03:49.713",
+      "announcementText": "I'm currently looking for a transfer opportunity where I can continue developing both athletically and academically in a competitive and supportive environment.\n\nI'm a player who is always willing to learn, improve, and give everything on the field!   \n\nLooking to transfer to an NCAA Division I, Division II or NAIA program for Spring or Fall 2027.",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Jacqueline Carbajal Salmeron",
+        "firstName": "Jacqueline",
+        "lastName": "Carbajal Salmeron",
+        "username": "jacqueline.carbajalsalmeron",
+        "city": "McKenzie",
+        "state": "TN",
+        "positions": "M, D",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "",
+        "profileId": 2441293
+      },
+      "priorSchool": {
+        "displayName": "Bethel University Women's Soccer",
+        "division": "NAIA",
+        "city": "McKenzie",
+        "state": "TN"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/jacqueline.carbajalsalmeron/soccerwomen/4109"
+    },
     {
       "id": 4094,
       "announcementDateUtc": "2026-12-02T20:38:15.467",
