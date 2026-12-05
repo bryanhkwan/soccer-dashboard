@@ -1,11 +1,61 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-04T15:21:23.369Z",
+  "generatedAt": "2026-12-05T06:47:22.909Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 217,
+  "totalCount": 218,
   "players": [
+    {
+      "id": 4133,
+      "announcementDateUtc": "2026-12-04T23:10:12.997",
+      "announcementText": "Looking for a competitive spirit team with a dominating mindset that also has a great team culture and  a school that has my major.",
+      "yearsOfEligibility": 4,
+      "athlete": {
+        "displayName": "Megan Mukiibi",
+        "firstName": "Megan",
+        "lastName": "Mukiibi",
+        "username": "megan.1868470",
+        "city": "El Paso",
+        "state": "TX",
+        "positions": "F, M",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 1868470
+      },
+      "priorSchool": {
+        "displayName": "Eastern New Mexico University Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Portales",
+        "state": "NM"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/megan.1868470/soccerwomen/4133"
+    },
+    {
+      "id": 4126,
+      "announcementDateUtc": "2026-12-04T17:24:07.663",
+      "announcementText": "I intend to transfer to a school in KY/OH to do exercise science or fitness and wellness with the intent to do cardiac rehab. I am a forward/midfielder. ",
+      "yearsOfEligibility": 4,
+      "athlete": {
+        "displayName": "Morgan Conley",
+        "firstName": "Morgan",
+        "lastName": "Conley",
+        "username": "morgan.conley",
+        "city": "Florence",
+        "state": "KY",
+        "positions": "F, M",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "Fitness and wellness/exercise science ",
+        "profileId": 2271491
+      },
+      "priorSchool": {
+        "displayName": "Campbellsville University Women's Soccer",
+        "division": "NAIA",
+        "city": "Campbellsville",
+        "state": "KY"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/morgan.conley/soccerwomen/4126"
+    },
     {
       "id": 4109,
       "announcementDateUtc": "2026-12-03T16:03:49.713",
@@ -55,31 +105,6 @@ window.TRANSFER_PORTAL_DATASET = {
         "state": "PA"
       },
       "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/addison.emenheiser/soccerwomen/4094"
-    },
-    {
-      "id": 4093,
-      "announcementDateUtc": "2026-12-02T20:32:22.997",
-      "announcementText": "I am a forward and midfielder transferring from Mission University (NAIA) with 3 years of eligibility remaining. During my 2026 freshman season, I started 13 matches, logged 1,164 minutes, and led my team in scoring with 4 goals and a 69.6% shots-on-goal rate.\nI am looking for a competitive program at the NCAA D1, D2, D3, or top-tier NAIA level—ideally closer to home in Arkansas, Missouri, or the surrounding region, though I am open to the right fit anywhere. My goal is to join a high-level environment that prioritizes player development and will help prepare me to compete at the professional level.\nAcademically, I am pursuing a degree in Exercise Science. My highlight film and full game footage are available on my profile—please feel free to reach out!",
-      "yearsOfEligibility": 3,
-      "athlete": {
-        "displayName": "Myla Skenderović",
-        "firstName": "Myla",
-        "lastName": "Skenderović",
-        "username": "myla.skenderovic",
-        "city": "Beebe",
-        "state": "AR",
-        "positions": "F, M",
-        "highSchoolGraduationYear": 2026,
-        "plannedMajor": "",
-        "profileId": 2506639
-      },
-      "priorSchool": {
-        "displayName": "Mission University Women's Soccer",
-        "division": "NAIA",
-        "city": "Springfield",
-        "state": "MO"
-      },
-      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/myla.skenderovic/soccerwomen/4093"
     },
     {
       "id": 4088,
