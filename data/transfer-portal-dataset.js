@@ -1,11 +1,61 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-06T06:47:29.215Z",
+  "generatedAt": "2026-12-07T06:59:49.278Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 218,
+  "totalCount": 220,
   "players": [
+    {
+      "id": 4150,
+      "announcementDateUtc": "2026-12-06T18:40:38.733",
+      "announcementText": "I am looking for a college where I can continue my education in Radiography while also having the opportunity to join a soccer team and play competitive, organized soccer. I would love to find a school where I can be part of a team, compete, improve my skills, and experience playing soccer at the college level. I am open to relocating and do not have a specific state or location in mind. My biggest priorities are finding a school with a Radiography program and an opportunity to play on a soccer team. I am open to different playing levels, would love to find a school where I can pursue both of my goals.",
+      "yearsOfEligibility": 4,
+      "athlete": {
+        "displayName": "Alaina Martindale",
+        "firstName": "Alaina",
+        "lastName": "Martindale",
+        "username": "alaina.martindale",
+        "city": "Jackson",
+        "state": "MI",
+        "positions": "M",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "",
+        "profileId": 1458128
+      },
+      "priorSchool": {
+        "displayName": "Mississippi Valley State University Women's Soccer",
+        "division": "NCAA D1",
+        "city": "Itta Bena",
+        "state": "MS"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/alaina.martindale/soccerwomen/4150"
+    },
+    {
+      "id": 4148,
+      "announcementDateUtc": "2026-12-06T16:28:25.493",
+      "announcementText": "I am looking for a college program that offers a competitive environment and a strong academic experience. I want to be part of a program that pushes me to grow as an athlete while also challenging me academically. I value a coaching staff and team culture that encourage hard work, discipline, accountability, and continuous improvement. My goal is to compete at the highest level possible, contribute to a successful team, and earn an education that will prepare me for success beyond soccer. I want to surround myself with people who challenge me to become a better player, student, and person.",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Jennifer Vasquez",
+        "firstName": "Jennifer",
+        "lastName": "Vasquez",
+        "username": "jennifer.vasquez.2775124",
+        "city": "Kansas City",
+        "state": "MO",
+        "positions": "M, D",
+        "highSchoolGraduationYear": 2024,
+        "plannedMajor": "",
+        "profileId": 2775124
+      },
+      "priorSchool": {
+        "displayName": "Chicago State University Women's Soccer",
+        "division": "NCAA D1",
+        "city": "Chicago",
+        "state": "IL"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/jennifer.vasquez.2775124/soccerwomen/4148"
+    },
     {
       "id": 4133,
       "announcementDateUtc": "2026-12-04T23:10:12.997",
