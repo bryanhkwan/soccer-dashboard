@@ -1,11 +1,86 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-07T06:59:49.278Z",
+  "generatedAt": "2026-12-08T06:49:46.777Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 220,
+  "totalCount": 223,
   "players": [
+    {
+      "id": 4182,
+      "announcementDateUtc": "2026-12-08T06:47:44.777",
+      "announcementText": "My name is Morgan Stancliff, and I am a second-year collegiate goalkeeper from Pensacola, Florida, currently playing at Centenary College of Louisiana and studying kinesiology/exercise science. I am reaching out because I am looking to transfer in the fall of 2027, to a school that offers strong academic and athletic opportunities where I can continue to develop as a goalkeeper and contribute to a high-level competitive program.",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Morgan Stancliff",
+        "firstName": "Morgan",
+        "lastName": "Stancliff",
+        "username": "morgan.stancliff",
+        "city": "Pensacola",
+        "state": "FL",
+        "positions": "GK",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "Kinesiology",
+        "profileId": 1486505
+      },
+      "priorSchool": {
+        "displayName": "Centenary College of Louisiana Women's Soccer",
+        "division": "NCAA D3",
+        "city": "Shreveport",
+        "state": "LA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/morgan.stancliff/soccerwomen/4182"
+    },
+    {
+      "id": 4179,
+      "announcementDateUtc": "2026-12-08T01:15:38.46",
+      "announcementText": "Seeking a team that will give me the opportunity to play forward and support the team's goal of competing in the NCAA tournament. Played in the 2026 United Athletic Conference Championship game and the first-round game of the NCAA Division I Women's Tournament. Goal highlight video: https://youtu.be/pljYlvv29k4?si=rpcBwGbgUpgCV0W7. Former player with the Michigan Hawks Soccer Club.",
+      "yearsOfEligibility": 4,
+      "athlete": {
+        "displayName": "MaKayla Galloway",
+        "firstName": "MaKayla",
+        "lastName": "Galloway",
+        "username": "makayla.galloway",
+        "city": "Grosse Pointe Woods",
+        "state": "MI",
+        "positions": "F",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 1895383
+      },
+      "priorSchool": {
+        "displayName": "Abilene Christian University Women's Soccer",
+        "division": "NCAA D1",
+        "city": "Abilene",
+        "state": "TX"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/makayla.galloway/soccerwomen/4179"
+    },
+    {
+      "id": 4172,
+      "announcementDateUtc": "2026-12-07T19:13:30.82",
+      "announcementText": "Forward (#9/#10) from Spain looking for a transfer opportunity for the spring 2027 semester. Junior with 2 years of eligibility remaining, currently in the transfer portal from Hampton University (NCAA D1). Previously captained Ranger College (JUCO), where we won the conference championship, with 19 goals and 10 assists in two seasons.\nI bring strong attacking vision, a reliable first touch, and a goal-scoring mindset. I am ready to contribute from day one.\nLooking for a schorlarship.\nFeel free to message me to schedule a call.\n*****@*****.***",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Nuria Alejo",
+        "firstName": "Nuria",
+        "lastName": "Alejo",
+        "username": "nuria.alejo",
+        "city": "Sevilla",
+        "state": "AN",
+        "positions": "F, M",
+        "highSchoolGraduationYear": 2024,
+        "plannedMajor": "",
+        "profileId": 2353772
+      },
+      "priorSchool": {
+        "displayName": "Hampton University Women's Soccer",
+        "division": "NCAA D1",
+        "city": "Hampton",
+        "state": "VA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/nuria.alejo/soccerwomen/4172"
+    },
     {
       "id": 4150,
       "announcementDateUtc": "2026-12-06T18:40:38.733",
