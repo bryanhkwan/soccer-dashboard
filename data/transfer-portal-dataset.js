@@ -1,36 +1,11 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-08T06:49:46.777Z",
+  "generatedAt": "2026-12-09T06:56:41.860Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 223,
+  "totalCount": 222,
   "players": [
-    {
-      "id": 4182,
-      "announcementDateUtc": "2026-12-08T06:47:44.777",
-      "announcementText": "My name is Morgan Stancliff, and I am a second-year collegiate goalkeeper from Pensacola, Florida, currently playing at Centenary College of Louisiana and studying kinesiology/exercise science. I am reaching out because I am looking to transfer in the fall of 2027, to a school that offers strong academic and athletic opportunities where I can continue to develop as a goalkeeper and contribute to a high-level competitive program.",
-      "yearsOfEligibility": 3,
-      "athlete": {
-        "displayName": "Morgan Stancliff",
-        "firstName": "Morgan",
-        "lastName": "Stancliff",
-        "username": "morgan.stancliff",
-        "city": "Pensacola",
-        "state": "FL",
-        "positions": "GK",
-        "highSchoolGraduationYear": 2025,
-        "plannedMajor": "Kinesiology",
-        "profileId": 1486505
-      },
-      "priorSchool": {
-        "displayName": "Centenary College of Louisiana Women's Soccer",
-        "division": "NCAA D3",
-        "city": "Shreveport",
-        "state": "LA"
-      },
-      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/morgan.stancliff/soccerwomen/4182"
-    },
     {
       "id": 4179,
       "announcementDateUtc": "2026-12-08T01:15:38.46",
