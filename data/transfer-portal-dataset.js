@@ -1,11 +1,86 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-09T06:56:41.860Z",
+  "generatedAt": "2026-12-10T06:57:49.615Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 222,
+  "totalCount": 225,
   "players": [
+    {
+      "id": 4211,
+      "announcementDateUtc": "2026-12-10T05:16:29.41",
+      "announcementText": "I left Campbellsville in May 2026 due to personal reasons and have spent the last season back in the UK. I am looking for an opportunity to return to America for Fall 2027 and finish what I started :) \nI would be returning for my senior year fired up and ready to win! ",
+      "yearsOfEligibility": 1,
+      "athlete": {
+        "displayName": "Holly Bo Dunning",
+        "firstName": "Holly",
+        "lastName": "Bo Dunning",
+        "username": "holly.bodunning",
+        "city": "Blackpool",
+        "state": "England",
+        "positions": "D",
+        "highSchoolGraduationYear": 2023,
+        "plannedMajor": "",
+        "profileId": 1910761
+      },
+      "priorSchool": {
+        "displayName": "Campbellsville University Women's Soccer",
+        "division": "NAIA",
+        "city": "Campbellsville",
+        "state": "KY"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/holly.bodunning/soccerwomen/4211"
+    },
+    {
+      "id": 4205,
+      "announcementDateUtc": "2026-12-09T18:36:48.17",
+      "announcementText": "I’m interested in other Division 2 and 3 schools. I mainly play midfield or forward but can play anywhere . ",
+      "yearsOfEligibility": 4,
+      "athlete": {
+        "displayName": "Hailey Rang",
+        "firstName": "Hailey",
+        "lastName": "Rang",
+        "username": "hailey.rang",
+        "city": "York",
+        "state": "PA",
+        "positions": "F, M",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 2775013
+      },
+      "priorSchool": {
+        "displayName": "University of Pittsburgh - Johnstown Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Johnstown",
+        "state": "PA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/hailey.rang/soccerwomen/4205"
+    },
+    {
+      "id": 4202,
+      "announcementDateUtc": "2026-12-09T16:36:59.103",
+      "announcementText": "I appreciate the experience I received attending hssu but I don’t think it’s a good fit for me. Currently I’m a freshman who didn’t play in the fall due to having acl surgery in May 2026. I should be cleared to play January. I’m looking for a stable team with good chemistry. Preferably near Kentucky. ",
+      "yearsOfEligibility": 4,
+      "athlete": {
+        "displayName": "Maya Wodraska",
+        "firstName": "Maya",
+        "lastName": "Wodraska",
+        "username": "maya.wodraska",
+        "city": "",
+        "state": "KY",
+        "positions": "F, D",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 2200231
+      },
+      "priorSchool": {
+        "displayName": "Harris-Stowe State University Women's Soccer",
+        "division": "NAIA",
+        "city": "St. Louis",
+        "state": "MO"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/maya.wodraska/soccerwomen/4202"
+    },
     {
       "id": 4179,
       "announcementDateUtc": "2026-12-08T01:15:38.46",
