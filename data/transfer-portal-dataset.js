@@ -1,11 +1,86 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-10T06:57:49.615Z",
+  "generatedAt": "2026-12-11T06:57:19.492Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 225,
+  "totalCount": 228,
   "players": [
+    {
+      "id": 4219,
+      "announcementDateUtc": "2026-12-10T23:51:34.383",
+      "announcementText": "I am entering the transfer portal with 2 seasons of eligibility remaining. \nI am looking for a program that values team culture, player development, and a competitive environment, while also being the right fit academically.\n\nI am a hardworking, committed, and adaptable player who is always eager to learn, improve, and challenge myself.",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Noemi Nater",
+        "firstName": "Noemi",
+        "lastName": "Nater",
+        "username": "noemi.nater",
+        "city": "Kölliken",
+        "state": "AG",
+        "positions": "M",
+        "highSchoolGraduationYear": 2024,
+        "plannedMajor": "Communications",
+        "profileId": 2004003
+      },
+      "priorSchool": {
+        "displayName": "Mid-America Christian University Women's Soccer",
+        "division": "NAIA",
+        "city": "Oklahoma City",
+        "state": "OK"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/noemi.nater/soccerwomen/4219"
+    },
+    {
+      "id": 4218,
+      "announcementDateUtc": "2026-12-10T20:35:48.76",
+      "announcementText": "I am entering the transfer portal due to financial circumstances. I have 3.5 years of eligibility remaining and play winger and midfield but I also have experience playing every position. I am a strong, dedicated player who is always motivated to improve and grow my skills every day. I am looking for a program that is the right fit athletically and academically, with the opportunity to continue developing and contributing to the team.",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Elizabeth Grijalva",
+        "firstName": "Elizabeth",
+        "lastName": "Grijalva",
+        "username": "elizabeth.grijalva",
+        "city": "Porter",
+        "state": "TX",
+        "positions": "F, M, D",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 2244235
+      },
+      "priorSchool": {
+        "displayName": "Oklahoma Baptist University Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Shawnee",
+        "state": "OK"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/elizabeth.grijalva/soccerwomen/4218"
+    },
+    {
+      "id": 4216,
+      "announcementDateUtc": "2026-12-10T18:21:15.207",
+      "announcementText": "I have decided to transfer with 3 years of eligibility.  I logged 1338 minutes this year, and my passing percentage was 78%.  I believe I would fit best in a system that values purposeful possession, as I am very comfortable in tight spaces and enjoy moving the ball around. ",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Alicia Martinez",
+        "firstName": "Alicia",
+        "lastName": "Martinez",
+        "username": "alicia.martinez.1285249",
+        "city": "Porter",
+        "state": "TX",
+        "positions": "M, D",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "Biology",
+        "profileId": 1285249
+      },
+      "priorSchool": {
+        "displayName": "Ferrum College Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Ferrum",
+        "state": "VA"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/alicia.martinez.1285249/soccerwomen/4216"
+    },
     {
       "id": 4211,
       "announcementDateUtc": "2026-12-10T05:16:29.41",
