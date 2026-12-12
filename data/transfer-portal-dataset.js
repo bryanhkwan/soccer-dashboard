@@ -1,11 +1,86 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-11T06:57:19.492Z",
+  "generatedAt": "2026-12-12T06:53:53.830Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 228,
+  "totalCount": 229,
   "players": [
+    {
+      "id": 4228,
+      "announcementDateUtc": "2026-12-12T04:35:02.57",
+      "announcementText": "I'm currently looking for a transfer opportunity where I can continue developing both athletically and academically in a competitive and supportive environment. \n\nI'm a player who is always willing to learn, improve, and give everything on the field!   \n\nLooking to transfer to an NCAA Division I, Division II or NAIA program for Spring or Fall 2027.",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Jacqueline Carbajal Salmeron",
+        "firstName": "Jacqueline",
+        "lastName": "Carbajal Salmeron",
+        "username": "jacqueline.carbajalsalmeron",
+        "city": "McKenzie",
+        "state": "TN",
+        "positions": "M, D",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "",
+        "profileId": 2441293
+      },
+      "priorSchool": {
+        "displayName": "Bethel University Women's Soccer",
+        "division": "NAIA",
+        "city": "McKenzie",
+        "state": "TN"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/jacqueline.carbajalsalmeron/soccerwomen/4228"
+    },
+    {
+      "id": 4226,
+      "announcementDateUtc": "2026-12-11T21:20:14.213",
+      "announcementText": "My goal is to compete at the highest level possible, and be successful. I want to be around people who challenge me to become a well rounded player and student. ",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Ayan Ahmed",
+        "firstName": "Ayan",
+        "lastName": "Ahmed",
+        "username": "ayan.ahmed",
+        "city": "Nashville",
+        "state": "TN",
+        "positions": "F, M, D",
+        "highSchoolGraduationYear": 2024,
+        "plannedMajor": "",
+        "profileId": 1824900
+      },
+      "priorSchool": {
+        "displayName": "West Virginia Wesleyan College Women's Soccer",
+        "division": "NCAA D2",
+        "city": "Century",
+        "state": "WV"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/ayan.ahmed/soccerwomen/4226"
+    },
+    {
+      "id": 4222,
+      "announcementDateUtc": "2026-12-11T13:50:52.33",
+      "announcementText": "I am a Portuguese international student-athlete currently a Junior at the University of Nevada, competing at the NCAA Division I level, with a 3.89 GPA. I am a left-footed center back with experience playing in Portugal, including youth national team experience (U15 and U18), and competing at the NJCAA and NCAA levels.\n\nI am looking for a competitive soccer program at the NCAA Division I or Division II level where I can continue developing as a player, contribute to the team’s success, and grow academically. I am interested in programs offering majors related to Sports Management, Exercise Science, or similar fields.\n\nI value a strong team culture, a competitive environment, supportive coaching staff, and a university that will help me succeed both on and off the field. I am open to different locations across the United States.",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Mariana Brito",
+        "firstName": "Mariana",
+        "lastName": "Brito",
+        "username": "mariana.brito",
+        "city": "Beiral do Lima",
+        "state": "Viana do Castelo",
+        "positions": "D",
+        "highSchoolGraduationYear": 2023,
+        "plannedMajor": "Sport management",
+        "profileId": 2309849
+      },
+      "priorSchool": {
+        "displayName": "University of Nevada - Reno Women's Soccer",
+        "division": "NCAA D1",
+        "city": "Reno",
+        "state": "NV"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/mariana.brito/soccerwomen/4222"
+    },
     {
       "id": 4219,
       "announcementDateUtc": "2026-12-10T23:51:34.383",
@@ -307,31 +382,6 @@ window.TRANSFER_PORTAL_DATASET = {
       "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/morgan.conley/soccerwomen/4126"
     },
     {
-      "id": 4109,
-      "announcementDateUtc": "2026-12-03T16:03:49.713",
-      "announcementText": "I'm currently looking for a transfer opportunity where I can continue developing both athletically and academically in a competitive and supportive environment.\n\nI'm a player who is always willing to learn, improve, and give everything on the field!   \n\nLooking to transfer to an NCAA Division I, Division II or NAIA program for Spring or Fall 2027.",
-      "yearsOfEligibility": 3,
-      "athlete": {
-        "displayName": "Jacqueline Carbajal Salmeron",
-        "firstName": "Jacqueline",
-        "lastName": "Carbajal Salmeron",
-        "username": "jacqueline.carbajalsalmeron",
-        "city": "McKenzie",
-        "state": "TN",
-        "positions": "M, D",
-        "highSchoolGraduationYear": 2025,
-        "plannedMajor": "",
-        "profileId": 2441293
-      },
-      "priorSchool": {
-        "displayName": "Bethel University Women's Soccer",
-        "division": "NAIA",
-        "city": "McKenzie",
-        "state": "TN"
-      },
-      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/jacqueline.carbajalsalmeron/soccerwomen/4109"
-    },
-    {
       "id": 4094,
       "announcementDateUtc": "2026-12-02T20:38:15.467",
       "announcementText": "After deciding where I wanted to play soccer, I thought my current college would be a great fit. That was until I was informed it would be shutting down in 2028. I am now searching for a new college to call home. I play at forward, midfield, and sometimes outside back. I’ve always been extremely passionate about the sport of soccer. Athletically, I would describe myself as being fast, having a great amount of endurance, focused, and driven. I also pride myself on being very coachable. I’m looking for a competitive level of play as I currently come from a division ll team. At the moment, I am undecided in my major. Ultimately, I would love to transfer for the spring semester.",
@@ -630,31 +680,6 @@ window.TRANSFER_PORTAL_DATASET = {
         "state": "OR"
       },
       "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/isabella.calderon.2769516/soccerwomen/4010"
-    },
-    {
-      "id": 4009,
-      "announcementDateUtc": "2026-11-24T20:08:37.217",
-      "announcementText": "I'm currently looking for a transfer opportunity where I can continue developing both athletically and academically in a competitive and supportive environment.\n\n I'm a player who is always willing to learn, improve, and give everything on the field!  \n\nLooking to transfer to an NCAA Division I or Division II program for Spring or Fall 2027.",
-      "yearsOfEligibility": 3,
-      "athlete": {
-        "displayName": "Jacqueline Carbajal Salmeron",
-        "firstName": "Jacqueline",
-        "lastName": "Carbajal Salmeron",
-        "username": "jacqueline.carbajalsalmeron",
-        "city": "McKenzie",
-        "state": "TN",
-        "positions": "M, D",
-        "highSchoolGraduationYear": 2025,
-        "plannedMajor": "",
-        "profileId": 2441293
-      },
-      "priorSchool": {
-        "displayName": "Bethel University Women's Soccer",
-        "division": "NAIA",
-        "city": "McKenzie",
-        "state": "TN"
-      },
-      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/jacqueline.carbajalsalmeron/soccerwomen/4009"
     },
     {
       "id": 4007,
