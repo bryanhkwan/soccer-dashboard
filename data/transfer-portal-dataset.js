@@ -1,10 +1,10 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-12T06:53:53.830Z",
+  "generatedAt": "2026-12-13T06:53:50.764Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 229,
+  "totalCount": 228,
   "players": [
     {
       "id": 4228,
@@ -55,31 +55,6 @@ window.TRANSFER_PORTAL_DATASET = {
         "state": "WV"
       },
       "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/ayan.ahmed/soccerwomen/4226"
-    },
-    {
-      "id": 4222,
-      "announcementDateUtc": "2026-12-11T13:50:52.33",
-      "announcementText": "I am a Portuguese international student-athlete currently a Junior at the University of Nevada, competing at the NCAA Division I level, with a 3.89 GPA. I am a left-footed center back with experience playing in Portugal, including youth national team experience (U15 and U18), and competing at the NJCAA and NCAA levels.\n\nI am looking for a competitive soccer program at the NCAA Division I or Division II level where I can continue developing as a player, contribute to the team’s success, and grow academically. I am interested in programs offering majors related to Sports Management, Exercise Science, or similar fields.\n\nI value a strong team culture, a competitive environment, supportive coaching staff, and a university that will help me succeed both on and off the field. I am open to different locations across the United States.",
-      "yearsOfEligibility": 2,
-      "athlete": {
-        "displayName": "Mariana Brito",
-        "firstName": "Mariana",
-        "lastName": "Brito",
-        "username": "mariana.brito",
-        "city": "Beiral do Lima",
-        "state": "Viana do Castelo",
-        "positions": "D",
-        "highSchoolGraduationYear": 2023,
-        "plannedMajor": "Sport management",
-        "profileId": 2309849
-      },
-      "priorSchool": {
-        "displayName": "University of Nevada - Reno Women's Soccer",
-        "division": "NCAA D1",
-        "city": "Reno",
-        "state": "NV"
-      },
-      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/mariana.brito/soccerwomen/4222"
     },
     {
       "id": 4219,
