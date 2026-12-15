@@ -1,11 +1,36 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-14T07:07:52.526Z",
+  "generatedAt": "2026-12-15T06:57:49.408Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 228,
+  "totalCount": 229,
   "players": [
+    {
+      "id": 4235,
+      "announcementDateUtc": "2026-12-14T20:00:02.747",
+      "announcementText": "Portuguese left-footed center back currently at the University of Nevada. Studying Interdisciplinary Studies with minors in Public Health and Sport Management. Looking for a new opportunity at the NCAA level, with Division I and Division II as my priorities. Motivated to contribute to a new program, continue developing as a player, and make an impact both on and off the field. Open to hearing from programs looking for a defender.",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Mariana Brito",
+        "firstName": "Mariana",
+        "lastName": "Brito",
+        "username": "mariana.brito",
+        "city": "Beiral do Lima",
+        "state": "Viana do Castelo",
+        "positions": "D",
+        "highSchoolGraduationYear": 2023,
+        "plannedMajor": "Sport management",
+        "profileId": 2309849
+      },
+      "priorSchool": {
+        "displayName": "University of Nevada - Reno Women's Soccer",
+        "division": "NCAA D1",
+        "city": "Reno",
+        "state": "NV"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/mariana.brito/soccerwomen/4235"
+    },
     {
       "id": 4228,
       "announcementDateUtc": "2026-12-12T04:35:02.57",
