@@ -1,11 +1,61 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-16T06:47:19.699Z",
+  "generatedAt": "2026-12-17T06:47:11.533Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 229,
+  "totalCount": 231,
   "players": [
+    {
+      "id": 4251,
+      "announcementDateUtc": "2026-12-17T03:20:53.44",
+      "announcementText": "I am looking for an opportunity to play at higher level in a competitive and professional environment. I am willing to play at any locations and any programs that will challenge me as an athlete and to help me continue to grow as a player and provide a strong team dynamic. Academically i am pursuing dental hygiene and kinesiology majors. I am a motivated and disciplined and am passionate to be able to contribute to a program that shares my goals and ambitions.",
+      "yearsOfEligibility": 3,
+      "athlete": {
+        "displayName": "Genesis Rivera",
+        "firstName": "Genesis",
+        "lastName": "Rivera",
+        "username": "genesis.rivera.2090538",
+        "city": "Splendora",
+        "state": "TX",
+        "positions": "M, D",
+        "highSchoolGraduationYear": 2025,
+        "plannedMajor": "",
+        "profileId": 2090538
+      },
+      "priorSchool": {
+        "displayName": "North American University Women's Soccer",
+        "division": "NAIA",
+        "city": "Stafford",
+        "state": "TX"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/genesis.rivera.2090538/soccerwomen/4251"
+    },
+    {
+      "id": 4247,
+      "announcementDateUtc": "2026-12-16T19:21:20.123",
+      "announcementText": "My name is Alessandra Martinez, and I am a 5’8” goalkeeper transferring from Oklahoma Wesleyan University with two years of NAIA eligibility remaining and a 3.0 GPA.\n\nI am looking for a competitive program where I can continue to develop as a goalkeeper, compete for playing time, and contribute to the team’s success. I am a hardworking, coachable, and dedicated athlete who values team culture and being challenged both on and off the field.\n\nAcademically, I am looking to continue my education in Digital Media Marketing or a related field. I am open to exploring both NCAA and NAIA opportunities and am willing to consider different locations to find the right athletic and academic fit.\n\nI am excited for this next chapter and look forward to connecting with coaches!",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Alessandra Martinez",
+        "firstName": "Alessandra",
+        "lastName": "Martinez",
+        "username": "alessandra.martinez.2780576",
+        "city": "Allen",
+        "state": "TX",
+        "positions": "GK",
+        "highSchoolGraduationYear": 2024,
+        "plannedMajor": "",
+        "profileId": 2780576
+      },
+      "priorSchool": {
+        "displayName": "Oklahoma Wesleyan University Women's Soccer",
+        "division": "NAIA",
+        "city": "Bartlesville",
+        "state": "OK"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/alessandra.martinez.2780576/soccerwomen/4247"
+    },
     {
       "id": 4235,
       "announcementDateUtc": "2026-12-14T20:00:02.747",
