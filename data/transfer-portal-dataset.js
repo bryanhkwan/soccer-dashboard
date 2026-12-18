@@ -1,11 +1,36 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-17T06:47:11.533Z",
+  "generatedAt": "2026-12-18T06:48:16.716Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 231,
+  "totalCount": 232,
   "players": [
+    {
+      "id": 4259,
+      "announcementDateUtc": "2026-12-17T23:11:25.98",
+      "announcementText": "I am a goalkeeper currently at Binghamton University, where I compete at the Division I level. I have 4 years left of eligibility. I have a strong background in competitive club soccer, including my experience with Cedar Stars–Monmouth Girls Academy. I am a dedicated, hardworking and coachable player who takes pride in my work ethic, communication, positioning, decision-making, shot-stopping and ability to organize the defense.\n\nAcademically, I am a Biology major with interests in pursuing a career in the medical or physical therapy field. I have maintained approximately a 3.6 college GPA and graduated high school with a 3.9 unweighted GPA and 4.9 weighted GPA. My academic background also includes 10 AP courses and National Honor Society recognition.\n\nI am looking for an opportunity to continue growing as a goalkeeper, contribute to a competitive program and find the right fit both academically and athletically. I bring a strong commitment to improvement, a team-first mentality and the determination to make the most of my collegiate soccer experience.\n",
+      "yearsOfEligibility": 4,
+      "athlete": {
+        "displayName": "Leila Shaw",
+        "firstName": "Leila",
+        "lastName": "Shaw",
+        "username": "leila.shaw",
+        "city": "Howell Township",
+        "state": "NJ",
+        "positions": "GK",
+        "highSchoolGraduationYear": 2026,
+        "plannedMajor": "",
+        "profileId": 2792610
+      },
+      "priorSchool": {
+        "displayName": "Binghamton University Women's Soccer",
+        "division": "NCAA D1",
+        "city": "Vestal",
+        "state": "NY"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/leila.shaw/soccerwomen/4259"
+    },
     {
       "id": 4251,
       "announcementDateUtc": "2026-12-17T03:20:53.44",
