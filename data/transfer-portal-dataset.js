@@ -1,11 +1,36 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-20T06:47:06.699Z",
+  "generatedAt": "2026-12-21T06:54:11.897Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 232,
+  "totalCount": 233,
   "players": [
+    {
+      "id": 4275,
+      "announcementDateUtc": "2026-12-20T15:43:46.21",
+      "announcementText": "Looking for a college offering a graduate program in Psych or Neuroscience. I have 2 years of eligibility remaining. On the field, I play 6/8/10 and have also played Center back before. Feel free to reach out!\n\nHighlight Video: https://youtu.be/Gh_mH5cqGpQ?si=IeXnZzIc_JkMMUpJ\n\nContact:\n*****@*****.***\n(***) *** ****",
+      "yearsOfEligibility": 2,
+      "athlete": {
+        "displayName": "Holly Czakert",
+        "firstName": "Holly",
+        "lastName": "Czakert",
+        "username": "holly.czakert.2757474",
+        "city": "Sarasota",
+        "state": "FL",
+        "positions": "M",
+        "highSchoolGraduationYear": 2024,
+        "plannedMajor": "",
+        "profileId": 2757474
+      },
+      "priorSchool": {
+        "displayName": "New College of Florida Women's Soccer",
+        "division": "NAIA",
+        "city": "Sarasota",
+        "state": "FL"
+      },
+      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/holly.czakert.2757474/soccerwomen/4275"
+    },
     {
       "id": 4259,
       "announcementDateUtc": "2026-12-17T23:11:25.98",
