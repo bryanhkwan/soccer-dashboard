@@ -1,10 +1,10 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-22T06:48:21.708Z",
+  "generatedAt": "2026-12-23T06:49:08.785Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 233,
+  "totalCount": 232,
   "players": [
     {
       "id": 4275,
@@ -4630,31 +4630,6 @@ window.TRANSFER_PORTAL_DATASET = {
         "state": "NC"
       },
       "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/martha.childs/soccerwomen/1414"
-    },
-    {
-      "id": 1413,
-      "announcementDateUtc": "2025-11-18T17:47:11.07",
-      "announcementText": "I am officially on the portal as of 11/17/2025\n\nTransfer reason: Change in family circumstances\n\nTwo-footed winger (I can also play attacking mid and outside back) with real college production, USLW/WPSL experience, and a SoCal soccer background (Cathedral Catholic, So Cal Blues Carlsbad NPL Discovery). This season I recorded .37 G/A per 90 and strong shot efficiency in a possession-based system. U20 Philippines pool. I’m targeting public/WUE universities and I’m open to depth or competing for a starting role. However, I am open to discussing possibilities with schools that fit my academic and financial profile",
-      "yearsOfEligibility": 2,
-      "athlete": {
-        "displayName": "Christin Broyles",
-        "firstName": "Christin",
-        "lastName": "Broyles",
-        "username": "christin.broyles.2401757",
-        "city": "",
-        "state": "CA",
-        "positions": "F, M, D",
-        "highSchoolGraduationYear": 2024,
-        "plannedMajor": "",
-        "profileId": 2401757
-      },
-      "priorSchool": {
-        "displayName": "Hamline University Women's Soccer",
-        "division": "NCAA D3",
-        "city": "Saint Paul",
-        "state": "MN"
-      },
-      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/christin.broyles.2401757/soccerwomen/1413"
     },
     {
       "id": 1406,
