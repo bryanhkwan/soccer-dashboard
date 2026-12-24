@@ -1,5 +1,5 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-23T06:49:08.785Z",
+  "generatedAt": "2026-12-24T06:49:14.640Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
@@ -1543,7 +1543,7 @@ window.TRANSFER_PORTAL_DATASET = {
         "username": "maria.frazier",
         "city": "Leander",
         "state": "TX",
-        "positions": "D",
+        "positions": "M, D",
         "highSchoolGraduationYear": 2024,
         "plannedMajor": "criminal Justice ",
         "profileId": 1558924
@@ -2518,7 +2518,7 @@ window.TRANSFER_PORTAL_DATASET = {
         "username": "maria.frazier",
         "city": "Leander",
         "state": "TX",
-        "positions": "D",
+        "positions": "M, D",
         "highSchoolGraduationYear": 2024,
         "plannedMajor": "criminal Justice ",
         "profileId": 1558924
@@ -3018,7 +3018,7 @@ window.TRANSFER_PORTAL_DATASET = {
         "username": "maria.frazier",
         "city": "Leander",
         "state": "TX",
-        "positions": "D",
+        "positions": "M, D",
         "highSchoolGraduationYear": 2024,
         "plannedMajor": "criminal Justice ",
         "profileId": 1558924
