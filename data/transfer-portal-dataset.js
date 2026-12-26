@@ -1,10 +1,10 @@
 window.TRANSFER_PORTAL_DATASET = {
-  "generatedAt": "2026-12-25T06:48:54.338Z",
+  "generatedAt": "2026-12-26T06:47:16.789Z",
   "sourceName": "FieldLevel",
   "sourceListUrl": "https://www.fieldlevel.com/app/portal-announcements?sportEnum=soccerwomen",
   "apiNote": "Data is aggregated from FieldLevel public transfer portal listings for NCAA women’s soccer. Availability and terms are controlled by FieldLevel.",
   "sportEnum": "soccerwomen",
-  "totalCount": 232,
+  "totalCount": 231,
   "players": [
     {
       "id": 4275,
@@ -880,31 +880,6 @@ window.TRANSFER_PORTAL_DATASET = {
         "state": "AL"
       },
       "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/lamya.foughal/soccerwomen/3998"
-    },
-    {
-      "id": 3993,
-      "announcementDateUtc": "2026-11-23T23:41:16.567",
-      "announcementText": "With two years of eligibility left, I am looking to transfer to a high level, competitive program that has a championship winning mentality at a nationally established academic institution. As I continue my collegiate career, I can offer proven scoring ability at the D1 level alongside a high soccer IQ and play making ability. \nContact:\n(***) *** ****\n*****@*****.***",
-      "yearsOfEligibility": 2,
-      "athlete": {
-        "displayName": "Devin Greer",
-        "firstName": "Devin",
-        "lastName": "Greer",
-        "username": "devin.greer",
-        "city": "Sacramento",
-        "state": "CA",
-        "positions": "F, M",
-        "highSchoolGraduationYear": 2024,
-        "plannedMajor": "",
-        "profileId": 2769357
-      },
-      "priorSchool": {
-        "displayName": "University of California - Santa Barbara Women's Soccer",
-        "division": "NCAA D1",
-        "city": "Santa Barbara",
-        "state": "CA"
-      },
-      "fieldLevelUrl": "https://www.fieldlevel.com/app/portal-announcements/devin.greer/soccerwomen/3993"
     },
     {
       "id": 3990,
